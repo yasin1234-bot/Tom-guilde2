@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#02040a">
+<title>TOM TxP GLORY — Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}
+html,body{min-height:100%;width:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px;color:#ffffff;
+background:radial-gradient(ellipse at 12% 8%,rgba(112,179,255,.16),transparent 38%),radial-gradient(ellipse at 90% 12%,rgba(31,94,255,.19),transparent 38%),linear-gradient(145deg,#0b0e17,#0f1625 54%,#0a0d15)}
+.layout{width:min(100%,900px);display:flex;align-items:center;justify-content:center;gap:26px}
+.card{width:100%;max-width:385px;padding:34px 30px 27px;border:1px solid rgba(31,94,255,.8);border-radius:29px;background:linear-gradient(145deg,rgba(16,25,44,.97),rgba(12,16,26,.98));box-shadow:0 24px 70px rgba(0,0,0,.4),0 0 28px rgba(31,94,255,.08);backdrop-filter:blur(18px)}
+.logo-row{display:flex;align-items:center;gap:14px;margin-bottom:29px}
+.logo-box{width:72px;height:72px;flex:0 0 72px;border-radius:17px;overflow:hidden;background:#000000;border:1px solid rgba(255,255,255,.25);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.logo-box img{width:100%;height:100%;object-fit:contain;display:block}
+.brand-name{font-family:Orbitron,Inter,sans-serif;font-size:25px;font-weight:900;letter-spacing:1px;line-height:1.35;color:#ffffff}
+.brand-sub{margin-top:5px;color:#6699ff;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.field{position:relative;margin:0 0 25px}
+.field i{position:absolute;left:17px;top:50%;transform:translateY(-50%);color:#d3d9e3;font-size:16px}
+.field input{width:100%;height:66px;padding:0 17px 0 49px;border-radius:15px;border:1px solid rgba(112,179,255,.2);outline:none;background:rgba(9,11,17,.76);color:#ffffff;font-size:17px;letter-spacing:1px;transition:.2s}
+.field input::placeholder{color:#9daac1;letter-spacing:0}
+.field input:focus{border-color:#70b3ff;box-shadow:0 0 0 3px rgba(112,179,255,.12)}
+.btn{width:100%;height:70px;border:1px solid rgba(255,255,255,.6);border-radius:16px;background:linear-gradient(110deg,#ffffff,#ffffff);color:#0f1524;font-size:15px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.2);transition:transform .2s,filter .2s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.err{min-height:19px;margin:-13px 0 12px;text-align:center;color:#1f5eff;font-size:12px;font-weight:700}
+.foot{margin-top:26px;padding-top:18px;border-top:1px solid rgba(102,153,255,.18);text-align:center;color:#d3d9e3;font-size:10px;font-weight:800;letter-spacing:2px}
+.support{max-width:260px;color:#70b3ff;font-size:17px;line-height:1.6}
+.support a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:650px){body{padding:18px}.layout{display:block}.card{margin:0 auto}.support{display:none}}
+@media(max-width:390px){.card{padding:29px 22px 24px}.brand-name{font-size:21px}.logo-box{width:64px;height:64px;flex-basis:64px}}
+</style>
+<style id="bwb-theme">/* Black · White · Blue theme */
+:root{--bg:#02040a;--blue:#1f5eff;--blue2:#3381ff;--blue3:#70b3ff}
+html,body{background:radial-gradient(ellipse 60% 45% at 10% 0%,rgba(31,94,255,.34),transparent 70%),radial-gradient(ellipse 45% 40% at 94% 8%,rgba(112,179,255,.16),transparent 70%),radial-gradient(ellipse 70% 45% at 50% 112%,rgba(31,94,255,.24),transparent 70%),linear-gradient(165deg,#02040a 0%,#061126 48%,#010208 100%) !important;background-attachment:fixed !important;color:#fff}
+::selection{background:#1f5eff;color:#fff}
+::-webkit-scrollbar-thumb{background:#1f5eff}
+.btn-gold,.lg-btn,.launch-btn,.btn-restart,.notice-btn,.btn.primary,.btn-violet{background:linear-gradient(110deg,#1f5eff 0%,#3381ff 60%,#70b3ff 100%) !important;color:#ffffff !important;border:0 !important;box-shadow:0 10px 30px rgba(31,94,255,.38),inset 0 1px 0 rgba(255,255,255,.28) !important}
+.btn-gold:hover,.lg-btn:hover,.launch-btn:hover{filter:brightness(1.12)}
+.nav-btn.active{background:linear-gradient(135deg,rgba(31,94,255,.55),rgba(51,129,255,.22)) !important;color:#fff !important;border-color:#3381ff !important}
+</style>
+</head>
+<body>
+<main class="layout">
+<section class="card" aria-label="TOM TxP GLORY login">
+  <div class="logo-row">
+    <div class="logo-box"><img src="/assets/TOM%20TxP_logo.jpg" alt="TOM TxP logo"></div>
+    <div><div class="brand-name">TOM TxP<br>GLORY</div><div class="brand-sub">BOT CONTROL PANEL</div></div>
+  </div>
+  <form id="login-form">
+    <div class="field"><i class="fa-solid fa-lock" aria-hidden="true"></i>
+      <input id="password" type="password" placeholder="Enter Password" autocomplete="current-password" required autofocus>
+    </div>
+    <div id="err" class="err" role="alert" aria-live="polite"></div>
+    <button class="btn" type="submit" id="submit-btn"><i class="fa-solid fa-right-to-bracket"></i>&nbsp; LOGIN</button>
+  </form>
+  <div class="foot">TOM TXP GLORY SYSTEM</div>
+</section>
+<aside class="support"><a href="https://t.me/txt406" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> Customer Service</a><br>Chat with us on Telegram</aside>
+</main>
+<script>
+document.getElementById("login-form").addEventListener("submit", async function(event){
+  event.preventDefault();
+  const password=document.getElementById("password").value;
+  const error=document.getElementById("err");
+  const button=document.getElementById("submit-btn");
+  error.textContent="";
+  button.disabled=true;
+  button.textContent="PLEASE WAIT...";
+  try{
+    const response=await fetch("/api/admin/login",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({password})
+    });
+    const data=await response.json();
+    if(data.ok){ location.href="/dashboard"; return; }
+    error.textContent=data.error||"Incorrect password";
+  }catch(e){ error.textContent="Connection error. Please try again."; }
+  button.disabled=false;
+  button.innerHTML='<i class="fa-solid fa-right-to-bracket"></i>&nbsp; LOGIN';
+});
+</script>
+</body>
+</html>
